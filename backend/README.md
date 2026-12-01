@@ -28,4 +28,4 @@ python -m unittest discover -s tests
 - `POST /api/documents` returns `501` because document upload and storage are not configured.
 - Unknown routes return a JSON `404` response.
 
-The request body limit is 1 MB. This starter does not include AI answering, PDF parsing or storage, authentication, or a database. The frontend still uses its existing demo behavior until it is separately wired to this API.
+The request body limit is 1 MB. This starter does not include AI answering, PDF parsing or storage, authentication, or a database. The frontend still uses its existing demo behavior until it is separately wired to this API
